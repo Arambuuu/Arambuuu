@@ -1,11 +1,10 @@
-<img src="./assets/header.svg" width="100%" alt="Arambuuu — Code with intent. Design with clarity." />
-
-# Hi, I'm Aram.
-### Front-end developer who thinks in code and designs with intent.
+<img src="./assets/header.svg" width="100%" alt="Hi, I'm Aram. Code with intent. Design with clarity."/>
 
 I'm **Ra Ashni Aram D. Piloto**, also known as **Arambuuu** — a multidisciplinary developer and visual artist from Davao del Norte, Philippines. I work across front-end engineering, UI/UX and multimedia, with experience at Bridge Digital, KantiGo Solutions and in freelance creative work since 2017.
 
 [Explore my portfolio](https://arambuuu.github.io/portfolio/) · [LinkedIn](https://linkedin.com/in/Arambuuu) · [Email me](mailto:arampiloto@gmail.com)
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## What I build
 
@@ -30,7 +29,11 @@ Exploring desktop experiences, mobile utilities and full-stack applications, bri
 
 </details>
 
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
 ## Tools I reach for
+
+<img src="./assets/stack.svg" width="100%" alt="Frontend, backend and design tools in 3D"/>
 
 | Engineering | Design & production |
 | --- | --- |
@@ -38,6 +41,8 @@ Exploring desktop experiences, mobile utilities and full-stack applications, bri
 | Vue · React · Quasar | Illustrator · Premiere Pro |
 | Laravel · PHP · MySQL | After Effects · Visual design |
 | Tailwind CSS · Git | UI/UX · Multimedia |
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## Explore the work
 
@@ -47,12 +52,22 @@ Exploring desktop experiences, mobile utilities and full-stack applications, bri
 | Anime Hub | Anime discovery web experiment | [Live site](https://anime-hub-one-lac.vercel.app/) · [Repository](https://github.com/Arambuuu/anime-hub) |
 | KantiGo media controller | Desktop media and scoreboard engineering | [More about my work](https://arambuuu.github.io/portfolio/) |
 
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## Contributions in 3D
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
 ## Current direction
 
 - Building stronger full-stack engineering skills.
 - Exploring AI-assisted development and automation.
 - Connecting visual craft with practical software.
 - Learning Flutter for mobile product development.
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## Let's make something useful.
 
