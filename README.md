@@ -1,14 +1,14 @@
 <div align="center">
-  
-# Hello, I'm Aram!👋   
 
-### Web Developer • UI/UX • Multimedia Artist • Visual Artist
+<img src="./assets/header.svg" width="100%" alt="Hello, I'm Aram! Web Developer, UI/UX, Multimedia Artist, Visual Artist"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Arambuuu)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=vercel&logoColor=white)](https://arambuuu.my.canva.site/portfolio-arambuuu)
+<img src="https://komarev.com/ghpvc/?username=Arambuuu&color=58A6FF&style=for-the-badge&label=Profile+Views" alt="Profile Views"/>
 
 </div>
----
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 🚀 About Me
 
@@ -26,64 +26,83 @@ const aram = {
 };
 ```
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 🛠️ Tech Stack
 
-**Frontend Development**
-```
-Vue.js • React • JavaScript • HTML5 • CSS3 • Tailwind CSS
-```
-
-**Backend Development**
-```
-Laravel • PHP • Python • MySQL
-```
-
-**Design & Tools**
-```
-Figma • Adobe Photoshop • Premiere Pro • VS Code • Git & GitHub • WordPress
-```
-
 <div align="center">
 
-### Technologies I Work With
+<img src="./assets/stack.svg" width="100%" alt="Frontend, Backend and Design stack"/>
 
-<img src="https://skillicons.dev/icons?i=arduino,bootstrap,electron,vue,react,nextjs,laravel,php,python,js,html,css,tailwind,mysql,git,vscode,figma,github,ae,ai,ps,pr,wordpress&perline=8" />
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=arduino,bootstrap,electron,vue,react,nextjs,laravel,php,python,js,html,css,tailwind,mysql,git,vscode,figma,github,ae,ai,ps,pr,wordpress&perline=8" alt="Technologies I work with"/>
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## 💼 What I'm Up To
+
+<details open>
+<summary><b>🔭 Working on</b></summary>
+<br/>
+
+Full-stack web applications.
+
+</details>
+
+<details>
+<summary><b>🌱 Learning</b></summary>
+<br/>
+
+Advanced React patterns and Laravel best practices.
+
+</details>
+
+<details>
+<summary><b>👯 Collaboration</b></summary>
+<br/>
+
+Open to creative web projects.
+
+</details>
+
+<details>
+<summary><b>💬 Ask me about</b></summary>
+<br/>
+
+Frontend development, UI/UX design, or multimedia art.
+
+</details>
+
+<details>
+<summary><b>🌟 Featured projects</b></summary>
+<br/>
+
+See my latest work in my [portfolio](https://arambuuu.my.canva.site/portfolio-arambuuu).
+
+</details>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<!-- <img src="https://github-readme-stats.vercel.app/api?username=Arambuuu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Stats" height="170"/> -->
-
 <img src="https://streak-stats.demolab.com?user=Arambuuu&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=FF6B6B&currStreakLabel=C9D1D9" alt="GitHub Streak" height="170"/>
 
-<!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arambuuu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" height="170"/> -->
+### 🧊 3D Contributions
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
+
+### 🐍 Contribution Snake
+
+<img src="https://raw.githubusercontent.com/Arambuuu/Arambuuu/output/snake-dark.svg" width="100%" alt="Snake eating my contributions"/>
 
 </div>
 
----
-
-## 💼 What I'm Up To
-
-- 🔭 Currently working on full-stack web applications
-- 🌱 Learning advanced React patterns and Laravel best practices
-- 👯 Open to collaborating on creative web projects
-- 💬 Ask me about frontend development, UI/UX design, or multimedia art
-- 📫 Reach me via [LinkedIn](https://linkedin.com/in/Arambuuu)
-
----
-
-## 🌟 Featured Projects
-
-Check out my [portfolio](https://arambuuu.my.canva.site/portfolio-arambuuu) to see my latest work and creative projects!
-
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
@@ -93,12 +112,6 @@ Feel free to reach out for collaborations or just a friendly chat about tech and
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Arambuuu)
 
----
 **© 2026 Arambuuu • Crafted with 💙 and ☕**
 
-<img src="https://komarev.com/ghpvc/?username=Arambuuu&color=58A6FF&style=flat-square&label=Profile+Views" alt="Profile Views"/>
-
-
 </div>
-
-
