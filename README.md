@@ -1,117 +1,63 @@
-<div align="center">
+<img src="./assets/header.svg" width="100%" alt="Arambuuu — Code with intent. Design with clarity." />
 
-<img src="./assets/header.svg" width="100%" alt="Hello, I'm Aram! Web Developer, UI/UX, Multimedia Artist, Visual Artist"/>
+# Hi, I'm Aram.
+### Front-end developer who thinks in code and designs with intent.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Arambuuu)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=vercel&logoColor=white)](https://arambuuu.my.canva.site/portfolio-arambuuu)
-<img src="https://komarev.com/ghpvc/?username=Arambuuu&color=58A6FF&style=for-the-badge&label=Profile+Views" alt="Profile Views"/>
+I'm **Ra Ashni Aram D. Piloto**, also known as **Arambuuu** — a multidisciplinary developer and visual artist from Davao del Norte, Philippines. I work across front-end engineering, UI/UX and multimedia, with experience at Bridge Digital, KantiGo Solutions and in freelance creative work since 2017.
 
-</div>
+[Explore my portfolio](https://arambuuu.github.io/portfolio/) · [LinkedIn](https://linkedin.com/in/Arambuuu) · [Email me](mailto:arampiloto@gmail.com)
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-## 🚀 About Me
-
-> Passionate about crafting scalable, user-friendly web applications that make a difference.
-
-I'm a multidisciplinary creative developer focused on building elegant digital experiences. Currently expanding my expertise in **Full-Stack Development** while combining technical skills with artistic vision.
-
-```javascript
-const aram = {
-  code: ["JavaScript", "PHP", "Python", "HTML/CSS"],
-  frameworks: ["Vue.js", "React", "Laravel", "Tailwind CSS"],
-  design: ["UI/UX", "Multimedia Art", "Visual Design"],
-  currentFocus: "Building seamless full-stack applications",
-  interests: ["Web Performance", "User Experience", "Creative Coding"]
-};
-```
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="./assets/stack.svg" width="100%" alt="Frontend, Backend and Design stack"/>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=arduino,bootstrap,electron,vue,react,nextjs,laravel,php,python,js,html,css,tailwind,mysql,git,vscode,figma,github,ae,ai,ps,pr,wordpress&perline=8" alt="Technologies I work with"/>
-
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-## 💼 What I'm Up To
+## What I build
 
 <details open>
-<summary><b>🔭 Working on</b></summary>
-<br/>
+<summary><b>01 — Web interfaces</b> · Vue / React / Quasar</summary>
 
-Full-stack web applications.
-
-</details>
-
-<details>
-<summary><b>🌱 Learning</b></summary>
-<br/>
-
-Advanced React patterns and Laravel best practices.
+Production-oriented interfaces with clear information hierarchy, reusable components and maintainable workflows. I also work with Laravel, Tailwind CSS and MySQL.
 
 </details>
 
 <details>
-<summary><b>👯 Collaboration</b></summary>
-<br/>
+<summary><b>02 — Visual systems</b> · Figma / Adobe Creative Cloud</summary>
 
-Open to creative web projects.
-
-</details>
-
-<details>
-<summary><b>💬 Ask me about</b></summary>
-<br/>
-
-Frontend development, UI/UX design, or multimedia art.
+UI/UX prototypes, brand identities, promotional graphics, motion and print. My approach is to make the visual system work as well as the code behind it.
 
 </details>
 
 <details>
-<summary><b>🌟 Featured projects</b></summary>
-<br/>
+<summary><b>03 — Creative development</b> · Electron / Next.js / Flutter</summary>
 
-See my latest work in my [portfolio](https://arambuuu.my.canva.site/portfolio-arambuuu).
+Exploring desktop experiences, mobile utilities and full-stack applications, bringing together engineering and multimedia skills.
 
 </details>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+## Tools I reach for
 
-## 📊 GitHub Analytics
+| Engineering | Design & production |
+| --- | --- |
+| JavaScript · HTML · CSS | Figma · Photoshop |
+| Vue · React · Quasar | Illustrator · Premiere Pro |
+| Laravel · PHP · MySQL | After Effects · Visual design |
+| Tailwind CSS · Git | UI/UX · Multimedia |
 
-<div align="center">
+## Explore the work
 
-<img src="https://streak-stats.demolab.com?user=Arambuuu&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=FF6B6B&currStreakLabel=C9D1D9" alt="GitHub Streak" height="170"/>
+| Project / area | What it represents | Explore |
+| --- | --- | --- |
+| Portfolio & visual gallery | Web, branding and multimedia work | [Visit portfolio](https://arambuuu.github.io/portfolio/) |
+| Anime Hub | Anime discovery web experiment | [Live site](https://anime-hub-one-lac.vercel.app/) · [Repository](https://github.com/Arambuuu/anime-hub) |
+| KantiGo media controller | Desktop media and scoreboard engineering | [More about my work](https://arambuuu.github.io/portfolio/) |
 
-### 🧊 3D Contributions
+## Current direction
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
+- Building stronger full-stack engineering skills.
+- Exploring AI-assisted development and automation.
+- Connecting visual craft with practical software.
+- Learning Flutter for mobile product development.
 
-### 🐍 Contribution Snake
+## Let's make something useful.
 
-<img src="https://raw.githubusercontent.com/Arambuuu/Arambuuu/output/snake-dark.svg" width="100%" alt="Snake eating my contributions"/>
+I'm interested in front-end development, UI/UX and multimedia collaborations.
 
-</div>
+[Portfolio](https://arambuuu.github.io/portfolio/) · [GitHub](https://github.com/Arambuuu) · [LinkedIn](https://linkedin.com/in/Arambuuu) · [Email](mailto:arampiloto@gmail.com)
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-<div align="center">
-
-### Let's Connect! 🤝
-
-Feel free to reach out for collaborations or just a friendly chat about tech and design.
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Arambuuu)
-
-**© 2026 Arambuuu • Crafted with 💙 and ☕**
-
-</div>
+<sub>Arambuuu · Philippines (UTC+8)</sub>
