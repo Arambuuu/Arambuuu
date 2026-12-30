@@ -58,7 +58,7 @@ Exploring desktop experiences, mobile utilities and full-stack applications, bri
 
 ## Contributions in 3D
 
-HAPPY NEW YEAR!
+
 
 
 <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
@@ -81,3 +81,5 @@ I'm interested in front-end development, UI/UX and multimedia collaborations.
 [Portfolio](https://arambuuu.github.io/portfolio/) · [GitHub](https://github.com/Arambuuu) · [LinkedIn](https://linkedin.com/in/Arambuuu) · [Email](mailto:arampiloto@gmail.com)
 
 <sub>Arambuuu · Philippines (UTC+8)</sub>
+
+HAPPY NEW YEAR!
